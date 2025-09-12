@@ -1,9 +1,10 @@
 ﻿CREATE TABLE [dbo].[Posts]
 (
-	[Id] INT NOT NULL PRIMARY KEY IDENTITY, 
-    [UserId] INT NOT NULL, 
-    [Title] NVARCHAR(150) NOT NULL, 
-    [Body] TEXT NOT NULL, 
-    [DataCreated] DATETIME2 NOT NULL, 
-    CONSTRAINT [FK_Posts_Users] FOREIGN KEY ([UserId]) REFERENCES [Users]([Id])
-)
+    [Id] INT NOT NULL PRIMARY KEY IDENTITY,
+    [UserId] INT NOT NULL,
+    [Title] NVARCHAR(200) NOT NULL,
+    [Content] NVARCHAR(MAX) NOT NULL,
+    [DateCreated] DATETIME NOT NULL DEFAULT GETDATE(),
+
+    FOREIGN KEY (UserId) REFERENCES Users(Id)
+);

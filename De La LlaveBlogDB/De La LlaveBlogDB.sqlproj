@@ -62,6 +62,11 @@
   <ItemGroup>
     <Build Include="dbo\Tables\Users.sql" />
     <Build Include="dbo\Tables\Posts.sql" />
+    <Build Include="dbo\spUsers_Authenticate.sql" />
+    <Build Include="dbo\spUsers_Register.sql" />
+    <Build Include="dbo\spPosts_Insert.sql" />
+    <Build Include="dbo\spPosts_GetAll.sql" />
+    <Build Include="dbo\spPosts_GetById.sql" />
   </ItemGroup>
   <ItemGroup>
     <None Include="De La LlaveBlogDB.publish.xml" />
